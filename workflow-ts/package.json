@@ -1,0 +1,17 @@
+{
+  "name": "rebasable-workflow-ts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "local": "REBASABLE_WF_LOCAL=1 node dist/index.js"
+  },
+  "dependencies": {
+    "@rebasable/sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

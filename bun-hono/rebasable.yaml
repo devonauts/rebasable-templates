@@ -1,0 +1,9 @@
+# Bun + Hono on Rebasable. Docs: https://rebasable.com/templates/bun-hono
+services:
+  - type: web
+    name: bun-hono
+    runtime: bun
+    plan: free
+    buildCommand: bun install --frozen-lockfile
+    startCommand: bun src/index.ts
+    healthCheckPath: /healthz

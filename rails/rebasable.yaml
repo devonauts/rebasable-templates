@@ -1,0 +1,23 @@
+# Rails 8 + Postgres on Rebasable, built from the Dockerfile that `rails new` generates.
+# bin/docker-entrypoint runs `rails db:prepare` before the server starts. Docs: https://rebasable.com/templates/rails
+services:
+  - type: web
+    name: rails
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: SECRET_KEY_BASE
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rails-db
+          property: connectionString
+      - key: RAILS_LOG_TO_STDOUT
+        value: "1"
+
+databases:
+  - name: rails-db
+    plan: free
+    databaseName: rails
+    user: rails

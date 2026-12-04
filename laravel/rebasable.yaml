@@ -1,0 +1,31 @@
+# Laravel + Postgres on Rebasable (FrankenPHP). docker/start.sh caches config and runs migrations on boot.
+# Docs: https://rebasable.com/templates/laravel
+services:
+  - type: web
+    name: laravel
+    runtime: docker
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_KEY_B64
+        generateValue: true
+      - key: APP_NAME
+        value: Laravel
+      - key: DB_CONNECTION
+        value: pgsql
+      - key: DB_URL
+        fromDatabase:
+          name: laravel-db
+          property: connectionString
+      - key: SESSION_DRIVER
+        value: database
+      - key: CACHE_STORE
+        value: database
+      - key: QUEUE_CONNECTION
+        value: database
+
+databases:
+  - name: laravel-db
+    plan: free
+    databaseName: laravel
+    user: laravel

@@ -1,0 +1,47 @@
+# Metabase (dashboards and SQL questions) on Rebasable, from the official Docker image.
+# Metabase runs on the JVM and needs about 1.5 GB of memory: Standard instance (2 GB).
+# Its own settings live in Postgres. Docs: https://rebasable.com/templates/metabase
+services:
+  - type: web
+    name: metabase
+    runtime: image
+    image:
+      url: docker.io/metabase/metabase:latest
+    plan: standard
+    port: 3000
+    healthCheckPath: /api/health
+    envVars:
+      - key: MB_JETTY_PORT
+        value: "3000"
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xmx1400m
+      - key: MB_ANON_TRACKING_ENABLED
+        value: "false"
+      - key: MB_DB_TYPE
+        value: postgres
+      - key: MB_DB_HOST
+        fromDatabase:
+          name: metabase-db
+          property: host
+      - key: MB_DB_PORT
+        fromDatabase:
+          name: metabase-db
+          property: port
+      - key: MB_DB_DBNAME
+        fromDatabase:
+          name: metabase-db
+          property: database
+      - key: MB_DB_USER
+        fromDatabase:
+          name: metabase-db
+          property: user
+      - key: MB_DB_PASS
+        fromDatabase:
+          name: metabase-db
+          property: password
+
+databases:
+  - name: metabase-db
+    plan: basic-256mb
+    databaseName: metabase
+    user: metabase

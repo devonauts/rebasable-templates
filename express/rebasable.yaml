@@ -1,0 +1,12 @@
+# Express on Rebasable. Docs: https://rebasable.com/templates/express
+services:
+  - type: web
+    name: express
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production

@@ -1,0 +1,9 @@
+# Rebasable Workflows starter (TypeScript). The worker image holds the task code; Rebasable runs each task
+# call in its own container. Docs: https://rebasable.com/templates/workflow-ts
+services:
+  - type: workflow
+    name: workflow-ts
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: node dist/index.js

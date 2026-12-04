@@ -1,0 +1,423 @@
+{
+  "repoUrl": "https://github.com/devonauts/rebasable-templates",
+  "templates": [
+    {
+      "slug": "express",
+      "name": "Express",
+      "nameEs": "Express",
+      "description": "Minimal Node.js API with Express 5: JSON routes, a health check and graceful shutdown.",
+      "descriptionEs": "API mínima de Node.js con Express 5: rutas JSON, health check y apagado ordenado.",
+      "category": "framework",
+      "tags": [
+        "node",
+        "javascript",
+        "api"
+      ],
+      "featured": true,
+      "runtime": "node",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "express/rebasable.yaml",
+      "sortOrder": 10,
+      "published": true
+    },
+    {
+      "slug": "nextjs",
+      "name": "Next.js",
+      "nameEs": "Next.js",
+      "description": "Next.js 16 app router site rendered on the server, with a health check route.",
+      "descriptionEs": "Sitio Next.js 16 con app router renderizado en el servidor y ruta de health check.",
+      "category": "framework",
+      "tags": [
+        "node",
+        "react",
+        "typescript",
+        "ssr"
+      ],
+      "featured": true,
+      "runtime": "node",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "nextjs/rebasable.yaml",
+      "sortOrder": 20,
+      "published": true
+    },
+    {
+      "slug": "react-router",
+      "name": "React Router (Remix)",
+      "nameEs": "React Router (Remix)",
+      "description": "React Router framework mode, the successor of Remix: server rendering, loaders and actions.",
+      "descriptionEs": "React Router en modo framework, el sucesor de Remix: renderizado en servidor, loaders y actions.",
+      "category": "framework",
+      "tags": [
+        "node",
+        "react",
+        "remix",
+        "ssr"
+      ],
+      "featured": false,
+      "runtime": "node",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "react-router/rebasable.yaml",
+      "sortOrder": 30,
+      "published": true
+    },
+    {
+      "slug": "astro",
+      "name": "Astro static site",
+      "nameEs": "Sitio estático con Astro",
+      "description": "Static Astro site served from the Rebasable edge, free, with long cache headers on hashed assets.",
+      "descriptionEs": "Sitio estático con Astro servido desde el edge de Rebasable, gratis, con caché larga en los assets con hash.",
+      "category": "framework",
+      "tags": [
+        "static",
+        "astro"
+      ],
+      "featured": true,
+      "runtime": "static",
+      "plan": "static",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "astro/rebasable.yaml",
+      "sortOrder": 40,
+      "published": true
+    },
+    {
+      "slug": "vite-react",
+      "name": "Vite + React",
+      "nameEs": "Vite + React",
+      "description": "Single-page app built with Vite and React 19, with the index.html rewrite for client-side routing.",
+      "descriptionEs": "Aplicación de una sola página con Vite y React 19, con el rewrite a index.html para rutas del lado del cliente.",
+      "category": "framework",
+      "tags": [
+        "static",
+        "react",
+        "spa",
+        "typescript"
+      ],
+      "featured": false,
+      "runtime": "static",
+      "plan": "static",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "vite-react/rebasable.yaml",
+      "sortOrder": 50,
+      "published": true
+    },
+    {
+      "slug": "django",
+      "name": "Django + Postgres",
+      "nameEs": "Django + Postgres",
+      "description": "Django 5.2 with gunicorn, WhiteNoise for static files, migrations before each deploy and a managed Postgres.",
+      "descriptionEs": "Django 5.2 con gunicorn, WhiteNoise para archivos estáticos, migraciones antes de cada deploy y Postgres administrado.",
+      "category": "framework",
+      "tags": [
+        "python",
+        "postgres",
+        "orm"
+      ],
+      "featured": true,
+      "runtime": "python",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "django/rebasable.yaml",
+      "sortOrder": 60,
+      "published": true
+    },
+    {
+      "slug": "fastapi",
+      "name": "FastAPI",
+      "nameEs": "FastAPI",
+      "description": "FastAPI with uvicorn and automatic OpenAPI docs at /docs.",
+      "descriptionEs": "FastAPI con uvicorn y documentación OpenAPI automática en /docs.",
+      "category": "framework",
+      "tags": [
+        "python",
+        "api",
+        "openapi"
+      ],
+      "featured": true,
+      "runtime": "python",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "fastapi/rebasable.yaml",
+      "sortOrder": 70,
+      "published": true
+    },
+    {
+      "slug": "flask",
+      "name": "Flask",
+      "nameEs": "Flask",
+      "description": "Flask 3 served by gunicorn.",
+      "descriptionEs": "Flask 3 servido con gunicorn.",
+      "category": "framework",
+      "tags": [
+        "python",
+        "api"
+      ],
+      "featured": false,
+      "runtime": "python",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "flask/rebasable.yaml",
+      "sortOrder": 80,
+      "published": true
+    },
+    {
+      "slug": "rails",
+      "name": "Rails + Postgres",
+      "nameEs": "Rails + Postgres",
+      "description": "Rails 8 built from its own production Dockerfile; the entrypoint runs db:prepare before the server starts.",
+      "descriptionEs": "Rails 8 construido con su propio Dockerfile de producción; el entrypoint ejecuta db:prepare antes de arrancar.",
+      "category": "framework",
+      "tags": [
+        "ruby",
+        "postgres",
+        "docker"
+      ],
+      "featured": true,
+      "runtime": "docker",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "rails/rebasable.yaml",
+      "sortOrder": 90,
+      "published": true
+    },
+    {
+      "slug": "laravel",
+      "name": "Laravel + Postgres",
+      "nameEs": "Laravel + Postgres",
+      "description": "Laravel 13 on FrankenPHP; migrations and config caching run on boot.",
+      "descriptionEs": "Laravel 13 sobre FrankenPHP; las migraciones y la caché de configuración corren al arrancar.",
+      "category": "framework",
+      "tags": [
+        "php",
+        "postgres",
+        "docker"
+      ],
+      "featured": false,
+      "runtime": "docker",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "laravel/rebasable.yaml",
+      "sortOrder": 100,
+      "published": true
+    },
+    {
+      "slug": "go-fiber",
+      "name": "Go Fiber",
+      "nameEs": "Go Fiber",
+      "description": "Go web server with Fiber v2, built automatically with no Dockerfile.",
+      "descriptionEs": "Servidor web en Go con Fiber v2, construido automáticamente sin Dockerfile.",
+      "category": "framework",
+      "tags": [
+        "go",
+        "api"
+      ],
+      "featured": false,
+      "runtime": "go",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "go-fiber/rebasable.yaml",
+      "sortOrder": 110,
+      "published": true
+    },
+    {
+      "slug": "rust-axum",
+      "name": "Rust Axum",
+      "nameEs": "Rust Axum",
+      "description": "Rust web server with Axum 0.8 and Tokio, compiled in release mode.",
+      "descriptionEs": "Servidor web en Rust con Axum 0.8 y Tokio, compilado en modo release.",
+      "category": "framework",
+      "tags": [
+        "rust",
+        "api"
+      ],
+      "featured": false,
+      "runtime": "rust",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "rust-axum/rebasable.yaml",
+      "sortOrder": 120,
+      "published": true
+    },
+    {
+      "slug": "phoenix",
+      "name": "Phoenix",
+      "nameEs": "Phoenix",
+      "description": "Elixir Phoenix 1.8 release built from the Dockerfile that phx.gen.release generates.",
+      "descriptionEs": "Release de Elixir Phoenix 1.8 construida con el Dockerfile que genera phx.gen.release.",
+      "category": "framework",
+      "tags": [
+        "elixir",
+        "docker"
+      ],
+      "featured": false,
+      "runtime": "docker",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "phoenix/rebasable.yaml",
+      "sortOrder": 130,
+      "published": true
+    },
+    {
+      "slug": "bun-hono",
+      "name": "Bun + Hono",
+      "nameEs": "Bun + Hono",
+      "description": "Hono on the Bun runtime: a small, fast TypeScript API.",
+      "descriptionEs": "Hono sobre Bun: una API en TypeScript pequeña y rápida.",
+      "category": "framework",
+      "tags": [
+        "bun",
+        "typescript",
+        "api"
+      ],
+      "featured": false,
+      "runtime": "bun",
+      "plan": "free",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "bun-hono/rebasable.yaml",
+      "sortOrder": 140,
+      "published": true
+    },
+    {
+      "slug": "strapi",
+      "name": "Strapi + Postgres",
+      "nameEs": "Strapi + Postgres",
+      "description": "Strapi 5 headless CMS with its admin panel and a managed Postgres. All secrets are generated on first deploy.",
+      "descriptionEs": "Strapi 5, CMS headless con panel de administración y Postgres administrado. Todos los secretos se generan en el primer deploy.",
+      "category": "cms",
+      "tags": [
+        "node",
+        "cms",
+        "postgres"
+      ],
+      "featured": true,
+      "runtime": "node",
+      "plan": "standard",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "strapi/rebasable.yaml",
+      "sortOrder": 150,
+      "published": true
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost",
+      "nameEs": "Ghost",
+      "description": "Ghost 5 blog and newsletter from the official image, with content on a persistent disk.",
+      "descriptionEs": "Blog y newsletter Ghost 5 desde la imagen oficial, con el contenido en un disco persistente.",
+      "category": "cms",
+      "tags": [
+        "blog",
+        "image",
+        "disk"
+      ],
+      "featured": false,
+      "runtime": "image",
+      "plan": "starter",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "ghost/rebasable.yaml",
+      "sortOrder": 160,
+      "published": true
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n + Postgres",
+      "nameEs": "n8n + Postgres",
+      "description": "n8n workflow automation from the official image, storing workflows and credentials in Postgres.",
+      "descriptionEs": "Automatización de flujos con n8n desde la imagen oficial, con flujos y credenciales guardados en Postgres.",
+      "category": "devtools",
+      "tags": [
+        "automation",
+        "image",
+        "postgres"
+      ],
+      "featured": true,
+      "runtime": "image",
+      "plan": "starter",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "n8n/rebasable.yaml",
+      "sortOrder": 170,
+      "published": true
+    },
+    {
+      "slug": "metabase",
+      "name": "Metabase",
+      "nameEs": "Metabase",
+      "description": "Metabase dashboards and SQL questions from the official image, with its settings in Postgres.",
+      "descriptionEs": "Dashboards y preguntas SQL con Metabase desde la imagen oficial, con su configuración en Postgres.",
+      "category": "analytics",
+      "tags": [
+        "bi",
+        "image",
+        "postgres",
+        "java"
+      ],
+      "featured": false,
+      "runtime": "image",
+      "plan": "standard",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "metabase/rebasable.yaml",
+      "sortOrder": 180,
+      "published": true
+    },
+    {
+      "slug": "workflow-ts",
+      "name": "Workflows starter (TypeScript)",
+      "nameEs": "Workflows inicial (TypeScript)",
+      "description": "Durable tasks with retries, timeouts, fan-out and a daily schedule, written with @rebasable/sdk.",
+      "descriptionEs": "Tareas durables con reintentos, timeouts, fan-out y una programación diaria, escritas con @rebasable/sdk.",
+      "category": "ai",
+      "tags": [
+        "workflows",
+        "typescript",
+        "node"
+      ],
+      "featured": false,
+      "runtime": "node",
+      "plan": "starter",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "workflow-ts/rebasable.yaml",
+      "sortOrder": 190,
+      "published": false
+    },
+    {
+      "slug": "workflow-python",
+      "name": "Workflows starter (Python)",
+      "nameEs": "Workflows inicial (Python)",
+      "description": "The same durable task example in Python with the rebasable package.",
+      "descriptionEs": "El mismo ejemplo de tareas durables en Python con el paquete rebasable.",
+      "category": "ai",
+      "tags": [
+        "workflows",
+        "python"
+      ],
+      "featured": false,
+      "runtime": "python",
+      "plan": "starter",
+      "repoUrl": "https://github.com/devonauts/rebasable-templates",
+      "branch": "main",
+      "blueprintPath": "workflow-python/rebasable.yaml",
+      "sortOrder": 200,
+      "published": false
+    }
+  ]
+}

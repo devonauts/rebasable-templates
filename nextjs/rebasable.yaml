@@ -1,0 +1,14 @@
+# Next.js on Rebasable. Docs: https://rebasable.com/templates/nextjs
+services:
+  - type: web
+    name: nextjs
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"

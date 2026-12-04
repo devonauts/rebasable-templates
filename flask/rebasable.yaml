@@ -1,0 +1,9 @@
+# Flask on Rebasable. Docs: https://rebasable.com/templates/flask
+services:
+  - type: web
+    name: flask
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --access-logfile -
+    healthCheckPath: /healthz

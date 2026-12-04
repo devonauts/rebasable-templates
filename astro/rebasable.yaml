@@ -1,0 +1,11 @@
+# Astro static site on Rebasable. Docs: https://rebasable.com/templates/astro
+services:
+  - type: web
+    name: astro
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    headers:
+      - path: /_astro/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

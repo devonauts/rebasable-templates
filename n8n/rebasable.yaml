@@ -1,0 +1,55 @@
+# n8n workflow automation + Postgres on Rebasable, from the official Docker image.
+# Docs: https://rebasable.com/templates/n8n
+services:
+  - type: web
+    name: n8n
+    runtime: image
+    image:
+      url: docker.io/n8nio/n8n:latest
+    plan: starter
+    port: 5678
+    dockerCommand: export WEBHOOK_URL="$REBASABLE_EXTERNAL_URL/" N8N_EDITOR_BASE_URL="$REBASABLE_EXTERNAL_URL/"; exec tini -- /docker-entrypoint.sh
+    healthCheckPath: /healthz
+    envVars:
+      - key: N8N_PORT
+        value: "5678"
+      - key: N8N_PROTOCOL
+        value: https
+      - key: N8N_PROXY_HOPS
+        value: "1"
+      - key: N8N_ENCRYPTION_KEY
+        generateValue: true
+      - key: N8N_DIAGNOSTICS_ENABLED
+        value: "false"
+      - key: N8N_RUNNERS_ENABLED
+        value: "true"
+      - key: DB_TYPE
+        value: postgresdb
+      - key: DB_POSTGRESDB_HOST
+        fromDatabase:
+          name: n8n-db
+          property: host
+      - key: DB_POSTGRESDB_PORT
+        fromDatabase:
+          name: n8n-db
+          property: port
+      - key: DB_POSTGRESDB_DATABASE
+        fromDatabase:
+          name: n8n-db
+          property: database
+      - key: DB_POSTGRESDB_USER
+        fromDatabase:
+          name: n8n-db
+          property: user
+      - key: DB_POSTGRESDB_PASSWORD
+        fromDatabase:
+          name: n8n-db
+          property: password
+      - key: GENERIC_TIMEZONE
+        value: UTC
+
+databases:
+  - name: n8n-db
+    plan: free
+    databaseName: n8n
+    user: n8n

@@ -1,0 +1,11 @@
+# Phoenix 1.8 on Rebasable, built from the Dockerfile that `mix phx.gen.release --docker` generates.
+# Docs: https://rebasable.com/templates/phoenix
+services:
+  - type: web
+    name: phoenix
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: SECRET_KEY_BASE
+        generateValue: true

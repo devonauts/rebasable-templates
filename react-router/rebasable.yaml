@@ -1,0 +1,12 @@
+# React Router (framework mode, the successor of Remix) on Rebasable. Docs: https://rebasable.com/templates/react-router
+services:
+  - type: web
+    name: react-router
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production

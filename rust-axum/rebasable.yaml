@@ -1,0 +1,7 @@
+# Rust Axum on Rebasable. Docs: https://rebasable.com/templates/rust-axum
+services:
+  - type: web
+    name: rust-axum
+    runtime: rust
+    plan: free
+    healthCheckPath: /healthz

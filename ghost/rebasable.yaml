@@ -1,0 +1,24 @@
+# Ghost 5 (blog and newsletter) on Rebasable, from the official Docker image.
+# Content and the SQLite database live on a persistent disk. Docs: https://rebasable.com/templates/ghost
+services:
+  - type: web
+    name: ghost
+    runtime: image
+    image:
+      url: docker.io/library/ghost:5-alpine
+    plan: starter
+    port: 2368
+    # Ghost needs its public URL; Rebasable provides it as REBASABLE_EXTERNAL_URL
+    # (set a `url` env var instead when you add a custom domain)
+    dockerCommand: export url="${url:-$REBASABLE_EXTERNAL_URL}"; exec docker-entrypoint.sh node current/index.js
+    disk:
+      name: ghost-content
+      mountPath: /var/lib/ghost/content
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: database__client
+        value: sqlite3
+      - key: database__connection__filename
+        value: /var/lib/ghost/content/data/ghost.db

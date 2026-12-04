@@ -1,0 +1,7 @@
+# Go Fiber on Rebasable. Docs: https://rebasable.com/templates/go-fiber
+services:
+  - type: web
+    name: go-fiber
+    runtime: go
+    plan: free
+    healthCheckPath: /healthz

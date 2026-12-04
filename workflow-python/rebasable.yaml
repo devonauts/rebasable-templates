@@ -1,0 +1,9 @@
+# Rebasable Workflows starter (Python). The worker image holds the task code; Rebasable runs each task
+# call in its own container. Docs: https://rebasable.com/templates/workflow-python
+services:
+  - type: workflow
+    name: workflow-python
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
