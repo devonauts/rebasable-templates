@@ -1,1 +1,2 @@
-rebasable>=0.1.0
+# Rebasable SDK, served by rebasable.com (pinned file URL, not a registry name)
+rebasable @ https://rebasable.com/dl/sdk/rebasable-0.2.0-py3-none-any.whl

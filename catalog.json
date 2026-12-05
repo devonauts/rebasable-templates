@@ -349,7 +349,7 @@
       ],
       "featured": true,
       "runtime": "image",
-      "plan": "starter",
+      "plan": "standard",
       "repoUrl": "https://github.com/devonauts/rebasable-templates",
       "branch": "main",
       "blueprintPath": "n8n/rebasable.yaml",
@@ -397,7 +397,7 @@
       "branch": "main",
       "blueprintPath": "workflow-ts/rebasable.yaml",
       "sortOrder": 190,
-      "published": false
+      "published": true
     },
     {
       "slug": "workflow-python",
@@ -417,7 +417,7 @@
       "branch": "main",
       "blueprintPath": "workflow-python/rebasable.yaml",
       "sortOrder": 200,
-      "published": false
+      "published": true
     }
   ]
 }

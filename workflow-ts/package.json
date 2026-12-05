@@ -8,7 +8,7 @@
     "local": "REBASABLE_WF_LOCAL=1 node dist/index.js"
   },
   "dependencies": {
-    "@rebasable/sdk": "^0.1.0"
+    "@rebasable/sdk": "https://rebasable.com/dl/sdk/rebasable-sdk-0.1.0.tgz"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

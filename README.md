@@ -26,8 +26,8 @@ same file: it works there unchanged.
 | [Ghost](ghost/) | image | starter | yes |
 | [n8n + Postgres](n8n/) | image | starter | yes |
 | [Metabase](metabase/) | image | standard | yes |
-| [Workflows starter (TypeScript)](workflow-ts/) | node | starter | not yet |
-| [Workflows starter (Python)](workflow-python/) | python | starter | not yet |
+| [Workflows starter (TypeScript)](workflow-ts/) | node | starter | yes |
+| [Workflows starter (Python)](workflow-python/) | python | starter | yes |
 
 ## How the gallery deploys a template
 
