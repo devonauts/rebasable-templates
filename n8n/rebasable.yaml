@@ -6,7 +6,7 @@ services:
     runtime: image
     image:
       url: docker.io/n8nio/n8n:latest
-    plan: starter
+    plan: standard
     port: 5678
     dockerCommand: export WEBHOOK_URL="$REBASABLE_EXTERNAL_URL/" N8N_EDITOR_BASE_URL="$REBASABLE_EXTERNAL_URL/"; exec tini -- /docker-entrypoint.sh
     healthCheckPath: /healthz
